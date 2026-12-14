@@ -1338,6 +1338,21 @@ Latest November Patch Merged
 - **Telegram Community Group:** [@Elixir_Discussion](https://t.me/Elixir_Discussion)
 - **Support / Buy Me a Coffee:** [projectelixiros.com/donate](https://projectelixiros.com/donate)
 
+</details>
+
+---
+
+### Essential Project Elixir Links
+
+- **Official Website:** [projectelixiros.com](https://projectelixiros.com)
+- **Official Downloads:** [projectelixiros.com/download](https://projectelixiros.com/download)
+- **Full Changelogs:** [projectelixiros.com/changelog](https://projectelixiros.com/changelog)
+- **Maintainers Code & Documentation:** [projectelixiros.com/documentation](https://projectelixiros.com/documentation)
+- **Apply for Maintainership:** [Maintainer Application Form](https://docs.google.com/forms/d/1eme8i0nXFNpv2fEfbskoANIwLUGy4KcYXssluWv6obE)
+- **Telegram Updates Channel:** [@Elixir_Updates](https://t.me/Elixir_Updates)
+- **Telegram Community Group:** [@Elixir_Discussion](https://t.me/Elixir_Discussion)
+- **Support / Buy Me a Coffee:** [projectelixiros.com/donate](https://projectelixiros.com/donate)
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/buymeacoffee_cover_4x1_bmc_light.png" alt="Project Elixir Android 17" />
 </p>
