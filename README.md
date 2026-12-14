@@ -1,18 +1,16 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/release_banner_v7_warm_16x9.png" alt="Project Elixir v7.0 Android 17 Cinnamon Bun" />
+  <img src="assets/readme/banner.svg" alt="Device Changelogs" width="100%" />
 </p>
 
-<br>
+## Device Changelogs — Project Elixir Android 17 シ
 
-### Introducing Project Elixir v7.0 — Android 17 (Cinnamon Bun) シ
+Official release notes for **Project Elixir v7.0 (Android 17 · Cinnamon Bun · `cb`)** — keeping the latest Android 17 release expanded up front, archiving older Android 12–16 histories inside collapsible sections, and feeding `latest_changelog.txt` directly into the ROM Updater.
 
-> *"Redefine Simplicity with your Android experience on our minimalistic custom ROM — where Android 17 Material 3 Expressive design meets robust security, performance, and stability."*
+### Highlights
 
-### ⊀ Unleash Innovation ⊁
-
-Elevate your experience with borderless Material 3 Expressive cards, automated 3-layer depth clocks, Brew Launcher, Muzo Hi-Fi, and balanced customization — all crafted with zero bloat.
-
-[![Download Project Elixir](https://img.shields.io/sourceforge/dm/project-elixir.svg)](https://projectelixiros.com/download) <img src="https://komarev.com/ghpvc/?username=Project-Elixir&style=flat-square" alt="Project-Elixir" /> [![Download Project Elixir](https://img.shields.io/sourceforge/dt/project-elixir.svg)](https://projectelixiros.com/download)
+- **Live Updater Integration** — `latest_changelog.txt` powers the in-ROM Updater changelog sheet with full Android 17 Expressive highlights
+- **Clean Collapsible History** — Only the latest Android 17 v7.0 release stays expanded; Android 16, 15, 14, 13 & 12 archives stay neatly folded
+- **68 Active Official Devices** — Per-device `<codename>.md` changelogs synced 1:1 with [projectelixiros.com/download](https://projectelixiros.com/download)
 
 ---
 
@@ -1327,32 +1325,35 @@ Latest November Patch Merged
 
 ---
 
-### Essential Project Elixir Links
+### Project Links
 
-- **Official Website:** [projectelixiros.com](https://projectelixiros.com)
-- **Official Downloads:** [projectelixiros.com/download](https://projectelixiros.com/download)
-- **Full Changelogs:** [projectelixiros.com/changelog](https://projectelixiros.com/changelog)
-- **Maintainers Code & Documentation:** [projectelixiros.com/documentation](https://projectelixiros.com/documentation)
-- **Apply for Maintainership:** [Maintainer Application Form](https://docs.google.com/forms/d/1eme8i0nXFNpv2fEfbskoANIwLUGy4KcYXssluWv6obE)
-- **Telegram Updates Channel:** [@Elixir_Updates](https://t.me/Elixir_Updates)
-- **Telegram Community Group:** [@Elixir_Discussion](https://t.me/Elixir_Discussion)
-- **Support / Buy Me a Coffee:** [projectelixiros.com/donate](https://projectelixiros.com/donate)
+<p>
+  <a href="https://projectelixiros.com"><img src="assets/readme/btn_website.svg" alt="Official Website" height="40" /></a>&nbsp;
+  <a href="https://projectelixiros.com/team"><img src="assets/readme/btn_team.svg" alt="Meet the Team" height="40" /></a>&nbsp;
+  <a href="https://projectelixiros.com/download"><img src="assets/readme/btn_download.svg" alt="Download Builds" height="40" /></a><br/>
+  <a href="https://projectelixiros.com/changelog"><img src="assets/readme/btn_changelog.svg" alt="Changelog" height="40" /></a>&nbsp;
+  <a href="https://t.me/Elixir_Updates"><img src="assets/readme/btn_updates.svg" alt="Telegram Updates" height="40" /></a>&nbsp;
+  <a href="https://t.me/Elixir_Discussion"><img src="assets/readme/btn_support.svg" alt="Support Group" height="40" /></a>
+</p>
 
-</details>
+### Support Project Elixir
+
+Project Elixir is independently maintained and community-driven. Support ongoing development and server infrastructure:
+
+<p>
+  <a href="https://www.patreon.com/ProjectElixir"><img src="assets/readme/btn_patreon.svg" alt="Patreon Early Access" height="40" /></a>&nbsp;
+  <a href="https://projectelixiros.com/donate"><img src="assets/readme/btn_bmc.svg" alt="Buy Me a Coffee" height="40" /></a>&nbsp;
+  <a href="https://projectelixiros.com/donate"><img src="assets/readme/btn_paypal.svg" alt="PayPal" height="40" /></a>
+</p>
+
+UPI ID *(click the copy button on the right to copy directly to clipboard)*
+
+```text
+dwarmachine24@oksbi
+```
 
 ---
 
-### Essential Project Elixir Links
-
-- **Official Website:** [projectelixiros.com](https://projectelixiros.com)
-- **Official Downloads:** [projectelixiros.com/download](https://projectelixiros.com/download)
-- **Full Changelogs:** [projectelixiros.com/changelog](https://projectelixiros.com/changelog)
-- **Maintainers Code & Documentation:** [projectelixiros.com/documentation](https://projectelixiros.com/documentation)
-- **Apply for Maintainership:** [Maintainer Application Form](https://docs.google.com/forms/d/1eme8i0nXFNpv2fEfbskoANIwLUGy4KcYXssluWv6obE)
-- **Telegram Updates Channel:** [@Elixir_Updates](https://t.me/Elixir_Updates)
-- **Telegram Community Group:** [@Elixir_Discussion](https://t.me/Elixir_Discussion)
-- **Support / Buy Me a Coffee:** [projectelixiros.com/donate](https://projectelixiros.com/donate)
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/buymeacoffee_cover_4x1_bmc_light.png" alt="Project Elixir Android 17" />
+  <img src="assets/readme/footer.svg" alt="Project Elixir Android 17 Cinnamon Bun" width="100%" />
 </p>
