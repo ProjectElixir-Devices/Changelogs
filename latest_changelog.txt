@@ -1,1 +1,35 @@
-Changelog 101
+Project Elixir v7.0 — Android 17 (Cinnamon Bun) Initial Release
+
+Core & Material 3 Expressive UI
+- Introducing Project Elixir v7.0 based on Android 17 (Cinnamon Bun)
+- Unified Material 3 Expressive visual language with seamless borderless continuous cards across Settings, Essence, Brew Launcher, GameSpace, Sidebar & LineageParts
+- Redesigned Settings Dashboard hero with live dynamic greetings, scalloped dual-tone Monet badges & refreshed System / Users / About Phone pages
+- Redesigned Android 17 PackageInstaller with frosted glass bottom sheet, Package ID, Package Size, Version & Target API metadata card
+- Redesigned Notifications & Quick Settings (Separate vs Combined) Expressive previews
+- Live frosted blur across Quick Settings, Lockscreen Media Player, Volume Panel & dialogs
+- Restored Moto Milky Way & complete Project Elixir system font suite
+
+Lockscreen & Automated Depth Clocks
+- Automated 3-Layer Depth Clock Studio (disabled by default on fresh flash; auto-scans on enable) with smart subject validation & stale-cutout guard
+- Redesigned Lockscreen Clocks Studio with separate Large Clock & Small Clock editors and live wallpaper-backed previews
+- Added authentic expressive clock faces: HyperOS Stack, Graffiti Art, Graffiti Stack, Graffiti Compact, Now! 09:31, Giant 1206, Giant 1207, Fluted 2018, Glass 16:21, Dynamic 07/15 & Classic Weather 11/34
+- Built-in live Lockscreen & Home Screen weather (OmniJaws + keyless Open-Meteo fallback)
+
+Brew Launcher (Android 17 Expressive)
+- iOS-style stacked Recents deck with task pinning (Clear All protection), scroll haptics & relocated bottom RAM card (all toggleable)
+- Dark Monochrome & Outline Monochrome icon modes across launcher & search bar
+- Native Monet & Monochrome Hotseat Search Bar + live auto-searching Global Search (Apps, Files, Settings, direct Google/Web/Play Store & In-App Search)
+- App Drawer All | Categories segmented tabs with 2x2 frosted category cards & Pinned Apps
+- Home Screen top At-a-Glance (Day, Date & Live Weather)
+- NothingOS-inspired Folder Cover Studio (Dotted Symbols & Emoji covers)
+- Interactive Expressive Widgets (Scalloped Cloud Clock w/ Date Badge, Music Pill, Interactive Monthly Calendar, Alert Slider & Split Clock)
+
+Muzo Hi-Fi, Wallpapers Studio & Gaming
+- Muzo Hi-Fi pitch-black AMOLED player with glassmorphic floating dock & compact mini-player
+- Elixir Wallpapers Studio: 12 bespoke Android 17 wallpapers, live 4K Cloud Gallery & AI Wallpaper Generator
+- GameSpace & Sidebar Customization rebuilt in Android 17 Expressive full-screen card layouts
+
+Security & Integrity
+- Merged latest Android 17 Google Security Patch
+- Automated Play Integrity (PIF) & Keybox sync via Elixir Cloud & Updater
+- Stability, thermal & battery optimizations across the board

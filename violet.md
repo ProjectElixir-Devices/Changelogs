@@ -1,47 +1,49 @@
 <p align="center">
-  <img src="https://github.com/Project-Elixir/docs/blob/bkl/res/elixir-a16banner.png" />
-</p
+  <img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/release_banner_v7_warm_16x9.png" alt="Project Elixir v7.0 Android 17 Cinnamon Bun" />
+</p>
+
 <br>
 
-### Introducing Project Elixir for Redmi Note 7 Pro (violet) シ
-"Redefine Simplicity with your android experience on our minimalistic custom rom — where sleek design meets robust security, performance, and stability."
+### Introducing Project Elixir v7.0 (Android 17 · Cinnamon Bun) for Redmi Note 7 Pro (`violet`) シ
+
+> *"Redefine Simplicity with your Android experience on our minimalistic custom ROM — where Material 3 Expressive design meets robust security, performance, and stability."*
 
 ### ⊀ Unleash Innovation ⊁
 
-> Elevate your user interface with minimalist design and with the striking of perfect balanced customization options, customize with ease.
+Elevate your user interface with Android 17 Material 3 Expressive borderless cards, automated 3-layer depth clocks, Brew Launcher, Muzo Hi-Fi, and balanced customization — crafted with zero bloat.
 
-### Changelog for Redmi Note 7 Pro (violet)
+### Device Changelog — Redmi Note 7 Pro (`violet`)
 
-> [!Warning]
-> **Retrofit Dynamic Partitions based builds are in v6.0 or above**
+> [!WARNING]
+> **Retrofit Dynamic Partitions are mandatory for Project Elixir v7.0 (Android 17) on Redmi Note 7 Pro (`violet`).**
 
-### v6.0 
-```
-- violet: Initial Release of Android 16 for violet
-- violet: Miui Camera added as default camera
-- violet: Latest Xcalibur kernel is included
-- violet: See kernel changes here: https://github.com/Joker-V2/kernel_xiaomi_violet/
-- violet: Firmware is already included in zip no need to flash additionally
+#### v7.0 | Android 17 | Cinnamon Bun (Initial Release)
+```text
+- violet: Initial Release of Project Elixir v7.0 based on Android 17 (Cinnamon Bun)
+- violet: Adapted full device & UI overlays for Android 17 Material 3 Expressive UI
+- violet: MIUI Camera included as default camera
+- violet: Latest Xcalibur kernel included (https://github.com/Joker-V2/kernel_xiaomi_violet/)
+- violet: Latest regional firmware pre-included (no separate firmware flash required)
+- violet: Updated Play Integrity & Keybox defaults for Android 17
 ```
 
 <br>
 
-> [!Important]
-> **Credits: A very special thanks to Project Elixir & TEAM**
-> * **Donate**: [Do consider donating or buying us a coffee](https://projectelixiros.com/donate)
-> * Recovery Link : [Tap here for link](https://projectelixiros.com/download)
-> * Any Extra File link if required : [Tap Here for link](https://sourceforge.net/projects/project-elixir/files/fifteen)
+> [!IMPORTANT]
+> **Credits: A very special thanks to Project Elixir & Team Elixir**
+> - **Official Website:** [projectelixiros.com](https://projectelixiros.com)
+> - **Device Download:** [projectelixiros.com/device/violet](https://projectelixiros.com/device/violet)
+> - **Installation Guide (Wiki):** [Wiki/violet.md](https://github.com/ProjectElixir-Devices/Wiki/blob/cb/violet.md)
+> - **Maintainers Code & Requirements:** [projectelixiros.com/documentation](https://projectelixiros.com/documentation)
+> - **Donate / Buy Me a Coffee:** [projectelixiros.com/donate](https://projectelixiros.com/donate)
+> - **Archived Builds (SourceForge):** [sourceforge.net/projects/project-elixir/files/seventeen](https://sourceforge.net/projects/project-elixir/files/seventeen)
 
-<br>
-
-> [!Note]
-> * Installation Guide: [Tap here](https://projectelixiros.com/download)
-> * Gapps is already included in zip no need to flash additionally
-> * For fixing play integrity: Open Updater, click on 'Update PlayIntergrity Fp' then clear play store data and reboot once
-> * If you are coming from PORTs then you need to Format Data and flash latest firmware [depending on the device]
-> * If you are coming from Android 12/13/14/15 to Android 16 then clean flash is compulsory and format data.
-> * If you are encrypted do format Data before flashing build to avoid bugs.
+> [!NOTE]
+> - **GApps are pre-included** in the ROM zip — do not flash separate GApps packages.
+> - **Play Integrity:** Open **Updater**, tap **Update Play Integrity**, clear Google Play Store data, and reboot once.
+> - **Clean Flash Required:** Moving from Android 12/13/14/15/16 or any PORT ROM to **Android 17 (`cb`)** requires a clean flash and **Format Data**.
+> - **Backup First:** Always back up your important data before flashing.
 
 <p align="center">
-  <img src="https://github.com/Project-Elixir/docs/blob/bkl/res/elixir-copyright.png" />
-</p
+  <img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/buymeacoffee_cover_4x1_bmc_light.png" alt="Project Elixir Android 17" />
+</p>
