@@ -6,11 +6,6 @@
 
 Official release notes for **Project Elixir v7.0 (Android 17 · Cinnamon Bun · `cb`)** — keeping the latest Android 17 release expanded up front, archiving older Android 12–16 histories inside collapsible sections, and feeding `latest_changelog.txt` directly into the ROM Updater.
 
-### Highlights
-
-- **Live Updater Integration** — `latest_changelog.txt` powers the in-ROM Updater changelog sheet with full Android 17 Expressive highlights
-- **Clean Collapsible History** — Only the latest Android 17 v7.0 release stays expanded; Android 16, 15, 14, 13 & 12 archives stay neatly folded
-- **68 Active Official Devices** — Per-device `<codename>.md` changelogs synced 1:1 with [projectelixiros.com/download](https://projectelixiros.com/download)
 
 ---
 
