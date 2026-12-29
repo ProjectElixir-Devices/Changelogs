@@ -15,16 +15,18 @@
 ### v7.0 | Android 17 | Cinnamon Bun (`cb`)
 
 ```text
-- munch: Initial Release of Project Elixir v7.0 based on Android 17 (Cinnamon Bun)
-- munch: Adapted overlays & device configurations for Android 17 Material 3 Expressive UI
-- munch: Merged latest Android 17 Google Security Patch & source improvements
-- munch: Updated device tree, blobs & kernel for Android 17 stability
+- munch: Initial official Project Elixir v7.0 (Android 17) bringup.
+- munch: Synced latest device tree, vendor blobs, and kernel upstream fixes.
+- munch: Tuned thermal and power profiles for balanced daily efficiency and sustained performance.
+- munch: Improved display color calibration, HBM behavior, and biometric unlock responsiveness.
+- munch: Fixed minor audio routing, IMS/VoLTE, and carrier config edge cases.
+- munch: Clean flash is mandatory for the initial Android 17 build.
 ```
 
 > [!NOTE]
 > - **Branch Map:** `A12 = v2.0 (snow)` · `A13 = v3.0 (Tiramisu)` · `A14 = v4.0 (UNO)` · `A15 = v5.0 (vany)` · `A16 = v6.0 (bkl)` · **`A17 = v7.0 (cb)`**
 > - **GApps are pre-included** in the ROM zip — do not flash separate GApps packages.
-> - **Play Integrity:** Open **Updater**, tap **Update Play Integrity**, clear Google Play Store data, and reboot once.
+> - **System Health & Updates:** Use **Elixir Updater** for signed OTA updates and system compatibility refreshes.
 > - **Clean Flash Required:** Upgrading from an older Android release or PORT ROM to **Android 17 (`cb`)** requires a Clean Flash & Format Data.
 > - **Archived Builds:** [SourceForge (Cinnamon Bun)](https://sourceforge.net/projects/project-elixir/files/seventeen)
 

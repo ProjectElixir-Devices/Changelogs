@@ -18,18 +18,17 @@
 ### v7.0 | Android 17 | Cinnamon Bun (`cb`)
 
 ```text
-- violet: Initial Release of Project Elixir v7.0 based on Android 17 (Cinnamon Bun)
-- violet: Adapted full device & UI overlays for Android 17 Material 3 Expressive UI
-- violet: MIUI Camera included as default camera
-- violet: Latest Xcalibur kernel included (https://github.com/Joker-V2/kernel_xiaomi_violet/)
-- violet: Latest regional firmware pre-included (no separate firmware flash required)
-- violet: Updated Play Integrity & Keybox defaults for Android 17
+- violet: Initial official Project Elixir v7.0 (Android 17) bringup.
+- violet: Shipped VantomKernel 4.14.357 tuned with UCLAMP, PSI, EROFS, and ADPF 1.71GHz touch boost.
+- violet: MIUI Camera and latest regional firmware pre-included (no separate firmware flash required).
+- violet: Enabled KawaseDarkmoon single-pass blur, early-boot eMMC read-ahead, and faster bootanimation handoff.
+- violet: Retrofit Dynamic Partitions recovery and clean flash are mandatory for the initial Android 17 build.
 ```
 
 > [!NOTE]
 > - **Branch Map:** `A12 = v2.0 (snow)` · `A13 = v3.0 (Tiramisu)` · `A14 = v4.0 (UNO)` · `A15 = v5.0 (vany)` · `A16 = v6.0 (bkl)` · **`A17 = v7.0 (cb)`**
 > - **GApps are pre-included** in the ROM zip — do not flash separate GApps packages.
-> - **Play Integrity:** Open **Updater**, tap **Update Play Integrity**, clear Google Play Store data, and reboot once.
+> - **System Health & Updates:** Use **Elixir Updater** for signed OTA updates and system compatibility refreshes.
 > - **Clean Flash Required:** Upgrading from an older Android release or PORT ROM to **Android 17 (`cb`)** requires a Clean Flash & Format Data.
 > - **Archived Builds:** [SourceForge (Cinnamon Bun)](https://sourceforge.net/projects/project-elixir/files/seventeen)
 

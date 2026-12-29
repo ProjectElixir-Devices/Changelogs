@@ -15,16 +15,18 @@
 ### v7.0 | Android 17 | Cinnamon Bun (`cb`)
 
 ```text
-- caiman: Initial Release of Project Elixir v7.0 based on Android 17 (Cinnamon Bun)
-- caiman: Adapted overlays & device configurations for Android 17 Material 3 Expressive UI
-- caiman: Merged latest Android 17 Google Security Patch & source improvements
-- caiman: Updated device tree, blobs & kernel for Android 17 stability
+- caiman: Initial official Project Elixir v7.0 (Android 17) bringup based on LineageOS 24.0.
+- caiman: Synced latest Pixel device tree, vendor blobs, and kernel upstream fixes.
+- caiman: Adapted Expressive Pixel Parts hub with live battery telemetry, Auto HBM, Saturation, and Pixel Torch controls.
+- caiman: Tuned thermal and Elixir Pulse power profiles for balanced daily efficiency and sustained performance.
+- caiman: Fixed minor audio routing, IMS/VoLTE, and carrier config edge cases.
+- caiman: Clean flash is mandatory for the initial Android 17 build.
 ```
 
 > [!NOTE]
 > - **Branch Map:** `A12 = v2.0 (snow)` · `A13 = v3.0 (Tiramisu)` · `A14 = v4.0 (UNO)` · `A15 = v5.0 (vany)` · `A16 = v6.0 (bkl)` · **`A17 = v7.0 (cb)`**
 > - **GApps are pre-included** in the ROM zip — do not flash separate GApps packages.
-> - **Play Integrity:** Open **Updater**, tap **Update Play Integrity**, clear Google Play Store data, and reboot once.
+> - **System Health & Updates:** Use **Elixir Updater** for signed OTA updates and system compatibility refreshes.
 > - **Clean Flash Required:** Upgrading from an older Android release or PORT ROM to **Android 17 (`cb`)** requires a Clean Flash & Format Data.
 > - **Archived Builds:** [SourceForge (Cinnamon Bun)](https://sourceforge.net/projects/project-elixir/files/seventeen)
 
